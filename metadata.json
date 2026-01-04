@@ -1,0 +1,5 @@
+{
+  "name": "Aurorix Transparency Portal",
+  "description": "A public dashboard for the Aurorix server providing real-time player logs, server status, and activity transparency to ensure fair play.",
+  "requestFramePermissions": []
+}
